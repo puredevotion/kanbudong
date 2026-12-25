@@ -15,10 +15,10 @@
   },
   "dependencies": {
     "@kanbudong/engine": "workspace:*",
-    "trystero": "^0.25.3"
+    "trystero": "^0.25.4"
   },
   "devDependencies": {
     "typescript": "^5.9.3",
-    "vitest": "^4.1.11"
+    "vitest": "^4.1.12"
   }
 }

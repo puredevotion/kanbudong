@@ -18,7 +18,7 @@
     "verify": "pnpm lint && pnpm typecheck && pnpm test && pnpm build"
   },
   "devDependencies": {
-    "oxlint": "^1.79.0",
+    "oxlint": "^1.99.0",
     "typescript": "^5.9.3"
   },
   "engines": {
